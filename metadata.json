@@ -1,0 +1,16 @@
+{
+  "name": "MyToken",
+  "symbol": "MTK",
+  "description": "A custom Solana token stored permanently on Lighthouse (Arweave-backed).",
+  "image": "https://gateway.lighthouse.storage/ipfs/bafkreieepsry6eknqdqkivj3h4mg5t6yd4j5aoteqgmlgcl5oomvwegyhy",
+  "attributes": [],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://gateway.lighthouse.storage/ipfs/bafkreieepsry6eknqdqkivj3h4mg5t6yd4j5aoteqgmlgcl5oomvwegyhy",
+        "type": "image/png"
+      }
+    ],
+    "category": "token"
+  }
+}
